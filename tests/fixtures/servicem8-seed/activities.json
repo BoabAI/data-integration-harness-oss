@@ -1,0 +1,45 @@
+[
+  { "jobKey": "job-mbm-001", "staffKey": "jack-thompson",  "start_date": "2025-11-03 08:00:00", "end_date": "2025-11-03 12:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-mbm-001", "staffKey": "mia-roberts",    "start_date": "2025-11-03 13:00:00", "end_date": "2025-11-03 16:45:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-mbm-002", "staffKey": "jack-thompson",  "start_date": "2026-04-08 09:00:00", "end_date": "2026-04-08 10:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-bvw-001", "staffKey": "sophie-nguyen",  "start_date": "2025-09-15 08:30:00", "end_date": "2025-09-15 15:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-bvw-001", "staffKey": "ethan-williams", "start_date": "2025-09-16 09:00:00", "end_date": "2025-09-16 13:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-bvw-002", "staffKey": "sophie-nguyen",  "start_date": "2026-04-15 10:00:00", "end_date": "2026-04-15 11:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-gdp-001", "staffKey": "mia-roberts",    "start_date": "2026-01-22 09:15:00", "end_date": "2026-01-22 12:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-gdp-002", "staffKey": "mia-roberts",    "start_date": "2026-04-12 08:30:00", "end_date": "2026-04-12 11:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-gdp-002", "staffKey": "jack-thompson",  "start_date": "2026-04-12 11:15:00", "end_date": "2026-04-12 13:45:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-ws-001",  "staffKey": "ethan-williams", "start_date": "2025-12-05 07:00:00", "end_date": "2025-12-05 15:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-ws-001",  "staffKey": "jack-thompson",  "start_date": "2025-12-06 07:00:00", "end_date": "2025-12-06 14:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-ws-002",  "staffKey": "sophie-nguyen",  "start_date": "2026-04-18 10:00:00", "end_date": "2026-04-18 11:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-vhfm-001","staffKey": "mia-roberts",    "start_date": "2026-02-10 08:45:00", "end_date": "2026-02-10 14:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-vhfm-001","staffKey": "ethan-williams", "start_date": "2026-02-11 09:00:00", "end_date": "2026-02-11 12:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-rc-001",  "staffKey": "jack-thompson",  "start_date": "2025-10-28 06:30:00", "end_date": "2025-10-28 14:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-rc-001",  "staffKey": "ethan-williams", "start_date": "2025-10-29 06:30:00", "end_date": "2025-10-29 13:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-rc-002",  "staffKey": "mia-roberts",    "start_date": "2026-04-05 09:00:00", "end_date": "2026-04-05 11:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-sg-001",  "staffKey": "sophie-nguyen",  "start_date": "2026-03-14 09:00:00", "end_date": "2026-03-14 12:15:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-sg-001",  "staffKey": "jack-thompson",  "start_date": "2026-03-14 13:00:00", "end_date": "2026-03-14 15:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-nad-001", "staffKey": "mia-roberts",    "start_date": "2026-02-02 08:30:00", "end_date": "2026-02-02 12:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-cvop-001","staffKey": "sophie-nguyen",  "start_date": "2026-04-14 10:00:00", "end_date": "2026-04-14 11:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-pc-001",  "staffKey": "ethan-williams", "start_date": "2025-12-18 09:00:00", "end_date": "2025-12-18 13:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-ahp-001", "staffKey": "jack-thompson",  "start_date": "2026-03-22 14:15:00", "end_date": "2026-03-22 17:30:00", "activity_was_scheduled": 0, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-ss-001",  "staffKey": "ethan-williams", "start_date": "2026-04-10 07:30:00", "end_date": "2026-04-10 15:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-ss-001",  "staffKey": "jack-thompson",  "start_date": "2026-04-11 07:30:00", "end_date": "2026-04-11 14:45:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-rr-001",  "staffKey": "sophie-nguyen",  "start_date": "2026-04-17 10:00:00", "end_date": "2026-04-17 11:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-kia-001", "staffKey": "mia-roberts",    "start_date": "2026-01-08 08:00:00", "end_date": "2026-01-08 16:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+  { "jobKey": "job-kia-001", "staffKey": "ethan-williams", "start_date": "2026-01-08 08:00:00", "end_date": "2026-01-08 16:30:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" },
+
+  { "jobKey": "job-al-001",  "staffKey": "jack-thompson",  "start_date": "2026-03-01 11:00:00", "end_date": "2026-03-01 12:00:00", "activity_was_scheduled": 1, "activity_type": "SiteVisit" }
+]

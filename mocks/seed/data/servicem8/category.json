@@ -1,0 +1,37 @@
+[
+  {
+    "uuid": "cat-plumb",
+    "name": "Plumbing",
+    "colour": "#3498db",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "cat-elec",
+    "name": "Electrical",
+    "colour": "#e74c3c",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "cat-build",
+    "name": "Building",
+    "colour": "#27ae60",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "cat-clean",
+    "name": "Cleaning",
+    "colour": "#9b59b6",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "cat-other",
+    "name": "Other",
+    "colour": "#7f8c8d",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  }
+]

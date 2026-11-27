@@ -1,0 +1,6 @@
+{
+  "results": [
+    { "from": { "id": "101" }, "to": [{ "id": "301", "type": "contact_to_company" }] },
+    { "from": { "id": "102" }, "to": [{ "id": "302", "type": "contact_to_company" }] }
+  ]
+}

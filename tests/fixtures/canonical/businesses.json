@@ -1,0 +1,1577 @@
+[
+  {
+    "key": "norwood-auto",
+    "name": "Norwood Auto Detailing",
+    "domain": "norwoodauto.example.com",
+    "industry": "AUTOMOTIVE",
+    "city": "Norwood",
+    "state": "SA",
+    "postcode": "5067",
+    "phone": "+61 8 8331 4421",
+    "employees": 4,
+    "annualRevenue": 620000,
+    "createdDate": "2024-08-15",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Dave", "lastName": "Henderson", "email": "bookings@norwoodauto.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Norwood Auto Detailing — annual detail subscription", "stage": "closedwon", "amount": 4800, "closeDate": "2026-02-10", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "greenleaf-nursery",
+    "name": "Greenleaf Nursery & Landscaping",
+    "domain": "greenleafnursery.example.com",
+    "industry": "FARMING",
+    "city": "Penrith",
+    "state": "NSW",
+    "postcode": "2750",
+    "phone": "+61 2 4732 8810",
+    "employees": 8,
+    "annualRevenue": 980000,
+    "createdDate": "2024-07-20",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Karen", "lastName": "Nguyen", "email": "karen@greenleafnursery.example.com", "jobTitle": "Owner", "primary": true },
+      { "firstName": "Sam", "lastName": "Nguyen", "email": "sam@greenleafnursery.example.com", "jobTitle": "Operations Manager", "primary": false }
+    ],
+    "deals": [
+      { "name": "Greenleaf Nursery — seasonal landscaping contract", "stage": "closedwon", "amount": 22000, "closeDate": "2026-03-15", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "fitzroy-legal",
+    "name": "Fitzroy Legal Partners",
+    "domain": "fitzroylegal.example.com",
+    "industry": "LEGAL_SERVICES",
+    "city": "Fitzroy",
+    "state": "VIC",
+    "postcode": "3065",
+    "phone": "+61 3 9417 5500",
+    "employees": 12,
+    "annualRevenue": 2400000,
+    "createdDate": "2024-05-10",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Patricia", "lastName": "Walsh", "email": "pwalsh@fitzroylegal.example.com", "jobTitle": "Managing Partner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Fitzroy Legal Partners — compliance advisory retainer", "stage": "closedwon", "amount": 48000, "closeDate": "2026-04-01", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "sunshine-bakehouse",
+    "name": "Sunshine Bakehouse",
+    "domain": "sunshinebakehouse.example.com",
+    "industry": "RESTAURANTS",
+    "city": "Sunshine",
+    "state": "VIC",
+    "postcode": "3020",
+    "phone": "+61 3 9311 7722",
+    "employees": 6,
+    "annualRevenue": 450000,
+    "createdDate": "2024-09-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Maria", "lastName": "Rossi", "email": "maria@sunshinebakehouse.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Sunshine Bakehouse — POS integration setup", "stage": "closedwon", "amount": 6500, "closeDate": "2026-01-22", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "albany-wellness",
+    "name": "Albany Wellness Clinic",
+    "domain": "albanywellness.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Albany",
+    "state": "WA",
+    "postcode": "6330",
+    "phone": "+61 8 9841 5544",
+    "employees": 9,
+    "annualRevenue": 1200000,
+    "createdDate": "2024-06-18",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Sophie", "lastName": "Anderson", "email": "admin@albanywellness.example.com", "jobTitle": "Practice Manager", "primary": true }
+    ],
+    "deals": [
+      { "name": "Albany Wellness Clinic — patient management system", "stage": "closedwon", "amount": 18500, "closeDate": "2026-02-28", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "hobart-printing",
+    "name": "Hobart Printing Works",
+    "domain": "hobartprinting.example.com",
+    "industry": "PRINTING",
+    "city": "Hobart",
+    "state": "TAS",
+    "postcode": "7000",
+    "phone": "+61 3 6234 8811",
+    "employees": 5,
+    "annualRevenue": 380000,
+    "createdDate": "2024-10-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Brian", "lastName": "Collins", "email": "brian@hobartprinting.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Hobart Printing Works — annual print management", "stage": "closedwon", "amount": 14200, "closeDate": "2026-03-20", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "canberra-it-solutions",
+    "name": "Canberra IT Solutions",
+    "domain": "canberraitsolns.example.com",
+    "industry": "INFORMATION_TECHNOLOGY_AND_SERVICES",
+    "city": "Canberra",
+    "state": "ACT",
+    "postcode": "2600",
+    "phone": "+61 2 6232 4400",
+    "employees": 18,
+    "annualRevenue": 3200000,
+    "createdDate": "2024-04-12",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "James", "lastName": "Thornton", "email": "james@canberraitsolns.example.com", "jobTitle": "CEO", "primary": true },
+      { "firstName": "Lena", "lastName": "Johansson", "email": "lena@canberraitsolns.example.com", "jobTitle": "Sales Manager", "primary": false }
+    ],
+    "deals": [
+      { "name": "Canberra IT Solutions — managed IT services package", "stage": "closedwon", "amount": 72000, "closeDate": "2026-04-15", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "brisbane-renewable-power",
+    "name": "Brisbane Renewable Power",
+    "domain": "brisbanerepower.example.com",
+    "industry": "RENEWABLES_ENVIRONMENT",
+    "city": "Brisbane",
+    "state": "QLD",
+    "postcode": "4000",
+    "phone": "+61 7 3210 8800",
+    "employees": 22,
+    "annualRevenue": 4100000,
+    "createdDate": "2024-03-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Alex", "lastName": "Mackenzie", "email": "alex@brisbanerepower.example.com", "jobTitle": "Managing Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Brisbane Renewable Power — solar monitoring platform", "stage": "closedwon", "amount": 56000, "closeDate": "2026-01-10", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "darwin-hospitality",
+    "name": "Darwin Hospitality Group",
+    "domain": "darwinhospitality.example.com",
+    "industry": "LEISURE_TRAVEL_TOURISM",
+    "city": "Darwin",
+    "state": "NT",
+    "postcode": "0800",
+    "phone": "+61 8 8941 3300",
+    "employees": 14,
+    "annualRevenue": 1650000,
+    "createdDate": "2024-08-22",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Tanya", "lastName": "Reid", "email": "tanya@darwinhospitality.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Darwin Hospitality Group — booking system integration", "stage": "closedwon", "amount": 28000, "closeDate": "2026-03-05", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "parramatta-constructions",
+    "name": "Parramatta Constructions",
+    "domain": "parramattaconstructions.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Parramatta",
+    "state": "NSW",
+    "postcode": "2150",
+    "phone": "+61 2 9635 7711",
+    "employees": 31,
+    "annualRevenue": 6800000,
+    "createdDate": "2024-02-18",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Tony", "lastName": "Papadopoulos", "email": "tony@parramattaconstructions.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Parramatta Constructions — project finance dashboard", "stage": "closedwon", "amount": 85000, "closeDate": "2026-04-20", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "gold-coast-fitness",
+    "name": "Gold Coast Fitness Academy",
+    "domain": "gcfitnessacademy.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Gold Coast",
+    "state": "QLD",
+    "postcode": "4217",
+    "phone": "+61 7 5538 6610",
+    "employees": 10,
+    "annualRevenue": 890000,
+    "createdDate": "2024-09-12",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Jake", "lastName": "Morrison", "email": "jake@gcfitnessacademy.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Gold Coast Fitness Academy — membership management system", "stage": "closedwon", "amount": 12800, "closeDate": "2026-02-14", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "newcastle-steel-fab",
+    "name": "Newcastle Steel Fabrications",
+    "domain": "newcastlesteelfab.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Newcastle",
+    "state": "NSW",
+    "postcode": "2300",
+    "phone": "+61 2 4929 5522",
+    "employees": 25,
+    "annualRevenue": 4700000,
+    "createdDate": "2024-01-30",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Gavin", "lastName": "Hartley", "email": "gavin@newcastlesteelfab.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Newcastle Steel Fabrications — production scheduling software", "stage": "closedwon", "amount": 42000, "closeDate": "2026-03-28", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "geelong-wine-exports",
+    "name": "Geelong Wine Exports",
+    "domain": "geelongwineexports.example.com",
+    "industry": "WINE_AND_SPIRITS",
+    "city": "Geelong",
+    "state": "VIC",
+    "postcode": "3220",
+    "phone": "+61 3 5222 9900",
+    "employees": 7,
+    "annualRevenue": 1100000,
+    "createdDate": "2024-07-08",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Claire", "lastName": "Devereaux", "email": "claire@geelongwineexports.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Geelong Wine Exports — export compliance module", "stage": "closedwon", "amount": 19500, "closeDate": "2026-04-08", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "adelaide-food-co",
+    "name": "Adelaide Food Co",
+    "domain": "adelaidefoodco.example.com",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Adelaide",
+    "state": "SA",
+    "postcode": "5000",
+    "phone": "+61 8 8221 6610",
+    "employees": 16,
+    "annualRevenue": 2900000,
+    "createdDate": "2024-05-22",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Michael", "lastName": "Ferraro", "email": "michael@adelaidefoodco.example.com", "jobTitle": "Director", "primary": true },
+      { "firstName": "Belinda", "lastName": "Ferraro", "email": "belinda@adelaidefoodco.example.com", "jobTitle": "Finance Manager", "primary": false }
+    ],
+    "deals": [
+      { "name": "Adelaide Food Co — supply chain analytics platform", "stage": "closedwon", "amount": 36000, "closeDate": "2026-01-30", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "perth-transport-logistics",
+    "name": "Perth Transport & Logistics",
+    "domain": "perthtransportlogistics.example.com",
+    "industry": "TRANSPORTATION_TRUCKING_RAILROAD",
+    "city": "Perth",
+    "state": "WA",
+    "postcode": "6000",
+    "phone": "+61 8 9321 4455",
+    "employees": 40,
+    "annualRevenue": 9200000,
+    "createdDate": "2023-11-14",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Dennis", "lastName": "Walcott", "email": "dennis@perthtransportlogistics.example.com", "jobTitle": "CEO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Perth Transport & Logistics — fleet management integration", "stage": "closedwon", "amount": 95000, "closeDate": "2026-04-25", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "cairns-tropical-tours",
+    "name": "Cairns Tropical Tours",
+    "domain": "cairnstropicaltours.example.com",
+    "industry": "LEISURE_TRAVEL_TOURISM",
+    "city": "Cairns",
+    "state": "QLD",
+    "postcode": "4870",
+    "phone": "+61 7 4051 2233",
+    "employees": 11,
+    "annualRevenue": 1350000,
+    "createdDate": "2024-10-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Lily", "lastName": "Yamamoto", "email": "lily@cairnstropicaltours.example.com", "jobTitle": "Operations Manager", "primary": true }
+    ],
+    "deals": [
+      { "name": "Cairns Tropical Tours — online booking platform", "stage": "closedwon", "amount": 24000, "closeDate": "2026-05-01", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "manly-retail-group",
+    "name": "Manly Retail Group",
+    "domain": "manlyretailgroup.example.com",
+    "industry": "RETAIL",
+    "city": "Manly",
+    "state": "NSW",
+    "postcode": "2095",
+    "phone": "+61 2 9977 1122",
+    "employees": 20,
+    "annualRevenue": 3500000,
+    "createdDate": "2024-04-08",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Helen", "lastName": "Svensson", "email": "helen@manlyretailgroup.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Manly Retail Group — inventory management upgrade", "stage": "closedwon", "amount": 31000, "closeDate": "2026-02-05", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "ballarat-engineering",
+    "name": "Ballarat Engineering Solutions",
+    "domain": "ballaratengineering.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Ballarat",
+    "state": "VIC",
+    "postcode": "3350",
+    "phone": "+61 3 5331 8844",
+    "employees": 19,
+    "annualRevenue": 3600000,
+    "createdDate": "2024-06-30",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Robert", "lastName": "Blackwood", "email": "robert@ballaratengineering.example.com", "jobTitle": "Principal Engineer", "primary": true }
+    ],
+    "deals": [
+      { "name": "Ballarat Engineering Solutions — CAD/ERP integration", "stage": "closedwon", "amount": 54000, "closeDate": "2026-03-10", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "jacaranda-downs-agri-supplies",
+    "name": "Jacaranda Downs Agricultural Supplies",
+    "domain": "jacarandadownsagri.example.com",
+    "industry": "FARMING",
+    "city": "Toowoomba",
+    "state": "QLD",
+    "postcode": "4350",
+    "phone": "+61 7 4632 7711",
+    "employees": 13,
+    "annualRevenue": 2100000,
+    "createdDate": "2024-07-25",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Bruce", "lastName": "Cameron", "email": "bruce@jacarandadownsagri.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Jacaranda Downs Agricultural Supplies — ordering portal", "stage": "closedwon", "amount": 26000, "closeDate": "2026-04-12", "invoice": "paid" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "coburg-landscape-design",
+    "name": "Coburg Landscape Design",
+    "domain": "coburglandscape.example.com",
+    "industry": "FARMING",
+    "city": "Coburg",
+    "state": "VIC",
+    "postcode": "3058",
+    "phone": "+61 3 9354 7733",
+    "employees": 7,
+    "annualRevenue": 820000,
+    "createdDate": "2024-11-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Toni", "lastName": "Esposito", "email": "toni@coburglandscape.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Coburg Landscape Design — garden maintenance subscription", "stage": "closedwon", "amount": 11200, "closeDate": "2026-02-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "quokka-cove-electrical",
+    "name": "Quokka Cove Electrical Services",
+    "domain": "quokkacoveelec.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Manly",
+    "state": "NSW",
+    "postcode": "2095",
+    "phone": "+61 2 9977 3300",
+    "employees": 11,
+    "annualRevenue": 1850000,
+    "createdDate": "2024-06-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Rachel", "lastName": "Osei", "email": "accounts@quokkacoveelec.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Quokka Cove Electrical — switchboard upgrade contract", "stage": "closedwon", "amount": 38000, "closeDate": "2026-05-04", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "capricorn-creek-plumbing",
+    "name": "Capricorn Creek Plumbing Solutions",
+    "domain": "capricorncreekplumbing.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Rockhampton",
+    "state": "QLD",
+    "postcode": "4700",
+    "phone": "+61 7 4922 5566",
+    "employees": 8,
+    "annualRevenue": 980000,
+    "createdDate": "2024-09-10",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Steve", "lastName": "Lawson", "email": "steve@capricorncreekplumbing.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Capricorn Creek Plumbing — job management software", "stage": "closedwon", "amount": 16000, "closeDate": "2026-05-11", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "warrnambool-dairy",
+    "name": "Warrnambool Dairy Partners",
+    "domain": "warrnamboolddairy.example.com",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Warrnambool",
+    "state": "VIC",
+    "postcode": "3280",
+    "phone": "+61 3 5562 4422",
+    "employees": 28,
+    "annualRevenue": 5200000,
+    "createdDate": "2024-03-14",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Judith", "lastName": "Nolan", "email": "judith@warrnamboolddairy.example.com", "jobTitle": "Finance Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Warrnambool Dairy Partners — production tracking system", "stage": "closedwon", "amount": 58000, "closeDate": "2026-04-27", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "coalcliff-ridge-auto-parts",
+    "name": "Coalcliff Ridge Auto Parts",
+    "domain": "coalcliffridgeautoparts.example.com",
+    "industry": "AUTOMOTIVE",
+    "city": "Wollongong",
+    "state": "NSW",
+    "postcode": "2500",
+    "phone": "+61 2 4228 6633",
+    "employees": 15,
+    "annualRevenue": 2300000,
+    "createdDate": "2024-05-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Scott", "lastName": "Petropoulos", "email": "scott@coalcliffridgeautoparts.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Coalcliff Ridge Auto Parts — parts catalogue system", "stage": "closedwon", "amount": 27000, "closeDate": "2026-03-22", "invoice": "draft" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "bunbury-timber",
+    "name": "Bunbury Timber & Hardware",
+    "domain": "bunburytimber.example.com",
+    "industry": "RETAIL",
+    "city": "Bunbury",
+    "state": "WA",
+    "postcode": "6230",
+    "phone": "+61 8 9721 3388",
+    "employees": 22,
+    "annualRevenue": 3800000,
+    "createdDate": "2024-04-20",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Nick", "lastName": "Hollis", "email": "nick@bunburytimber.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Bunbury Timber — stock management platform", "stage": "closedwon", "amount": 43000, "closeDate": "2026-02-01", "invoice": "draft" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "southport-mechanics",
+    "name": "Southport Auto Mechanics",
+    "domain": "southportmechanics.example.com",
+    "industry": "AUTOMOTIVE",
+    "city": "Southport",
+    "state": "QLD",
+    "postcode": "4215",
+    "phone": "+61 7 5591 4477",
+    "employees": 6,
+    "annualRevenue": 720000,
+    "createdDate": "2024-08-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Danny", "lastName": "Tran", "email": "danny@southportmechanics.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Southport Auto Mechanics — workshop management system", "stage": "closedwon", "amount": 9800, "closeDate": "2026-03-30", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "launceston-cafe-group",
+    "name": "Launceston Cafe Group",
+    "domain": "launcestoncafe.example.com",
+    "industry": "RESTAURANTS",
+    "city": "Launceston",
+    "state": "TAS",
+    "postcode": "7250",
+    "phone": "+61 3 6331 5599",
+    "employees": 18,
+    "annualRevenue": 1750000,
+    "createdDate": "2024-06-12",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Emma", "lastName": "Barker", "email": "emma@launcestoncafe.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Launceston Cafe Group — POS and ordering integration", "stage": "closedwon", "amount": 20000, "closeDate": "2026-01-25", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "mount-gambier-transport",
+    "name": "Mount Gambier Transport Co",
+    "domain": "mtgambiertransport.example.com",
+    "industry": "TRANSPORTATION_TRUCKING_RAILROAD",
+    "city": "Mount Gambier",
+    "state": "SA",
+    "postcode": "5290",
+    "phone": "+61 8 8725 6610",
+    "employees": 33,
+    "annualRevenue": 7100000,
+    "createdDate": "2023-12-20",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Grant", "lastName": "Fischer", "email": "grant@mtgambiertransport.example.com", "jobTitle": "CEO", "primary": true },
+      { "firstName": "Wendy", "lastName": "Fischer", "email": "wendy@mtgambiertransport.example.com", "jobTitle": "CFO", "primary": false }
+    ],
+    "deals": [
+      { "name": "Mount Gambier Transport — route optimisation system", "stage": "closedwon", "amount": 67000, "closeDate": "2025-12-15", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "mackay-mining-services",
+    "name": "Mackay Mining Services",
+    "domain": "mackaymining.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Mackay",
+    "state": "QLD",
+    "postcode": "4740",
+    "phone": "+61 7 4957 8899",
+    "employees": 55,
+    "annualRevenue": 12500000,
+    "createdDate": "2023-09-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Alan", "lastName": "Forsythe", "email": "alan@mackaymining.example.com", "jobTitle": "GM Operations", "primary": true }
+    ],
+    "deals": [
+      { "name": "Mackay Mining Services — equipment maintenance scheduling", "stage": "closedwon", "amount": 140000, "closeDate": "2025-11-20", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "kalgoorlie-gold-processors",
+    "name": "Kalgoorlie Gold Processors",
+    "domain": "kalgoorliegold.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Kalgoorlie",
+    "state": "WA",
+    "postcode": "6430",
+    "phone": "+61 8 9021 4400",
+    "employees": 48,
+    "annualRevenue": 18000000,
+    "createdDate": "2023-10-15",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Peter", "lastName": "Vandenberg", "email": "peter@kalgoorliegold.example.com", "jobTitle": "CFO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Kalgoorlie Gold Processors — compliance reporting suite", "stage": "closedwon", "amount": 185000, "closeDate": "2025-12-01", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "orange-apple-orchards",
+    "name": "Orange Apple Orchards",
+    "domain": "orangeapple.example.com",
+    "industry": "FARMING",
+    "city": "Orange",
+    "state": "NSW",
+    "postcode": "2800",
+    "phone": "+61 2 6362 7733",
+    "employees": 38,
+    "annualRevenue": 6200000,
+    "createdDate": "2023-07-10",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Hugh", "lastName": "Dunmore", "email": "hugh@orangeapple.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Orange Apple Orchards — harvest tracking platform", "stage": "closedwon", "amount": 88000, "closeDate": "2025-10-30", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "bendigo-wealth-advisors",
+    "name": "Bendigo Wealth Advisors",
+    "domain": "bendigowealthadvisors.example.com",
+    "industry": "INFORMATION_TECHNOLOGY_AND_SERVICES",
+    "city": "Bendigo",
+    "state": "VIC",
+    "postcode": "3550",
+    "phone": "+61 3 5443 8866",
+    "employees": 14,
+    "annualRevenue": 2800000,
+    "createdDate": "2024-01-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Victoria", "lastName": "Chan", "email": "victoria@bendigowealthadvisors.example.com", "jobTitle": "Principal", "primary": true }
+    ],
+    "deals": [
+      { "name": "Bendigo Wealth Advisors — client portal development", "stage": "closedwon", "amount": 62000, "closeDate": "2025-11-15", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "darwin-medical-centre",
+    "name": "Darwin Medical Centre",
+    "domain": "darwinmedical.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Darwin",
+    "state": "NT",
+    "postcode": "0810",
+    "phone": "+61 8 8981 2200",
+    "employees": 20,
+    "annualRevenue": 4500000,
+    "createdDate": "2023-11-01",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Linda", "lastName": "Agostino", "email": "linda@darwinmedical.example.com", "jobTitle": "Practice Manager", "primary": true }
+    ],
+    "deals": [
+      { "name": "Darwin Medical Centre — patient records system", "stage": "closedwon", "amount": 76000, "closeDate": "2025-12-08", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "shepparton-fresh-produce",
+    "name": "Shepparton Fresh Produce",
+    "domain": "sheppartonfresh.example.com",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Shepparton",
+    "state": "VIC",
+    "postcode": "3630",
+    "phone": "+61 3 5831 4422",
+    "employees": 42,
+    "annualRevenue": 8500000,
+    "createdDate": "2023-08-22",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Eric", "lastName": "Menzies", "email": "eric@sheppartonfresh.example.com", "jobTitle": "CEO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Shepparton Fresh Produce — export logistics system", "stage": "closedwon", "amount": 110000, "closeDate": "2026-01-18", "invoice": "paid" }
+    ],
+    "invoiceProfile": "dormant"
+  },
+  {
+    "key": "ipswich-security",
+    "name": "Ipswich Security Solutions",
+    "domain": "ipswichsecurity.example.com",
+    "industry": "INFORMATION_TECHNOLOGY_AND_SERVICES",
+    "city": "Ipswich",
+    "state": "QLD",
+    "postcode": "4305",
+    "phone": "+61 7 3281 7744",
+    "employees": 17,
+    "annualRevenue": 2600000,
+    "createdDate": "2024-07-15",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Owen", "lastName": "Gallagher", "email": "owen@ipswichsecurity.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Ipswich Security Solutions — network monitoring upgrade", "stage": "closedwon", "amount": 38000, "closeDate": "2026-03-18", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "burwood-medical-supplies",
+    "name": "Burwood Medical Supplies",
+    "domain": "burwoodmedical.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Burwood",
+    "state": "NSW",
+    "postcode": "2134",
+    "phone": "+61 2 9744 6622",
+    "employees": 23,
+    "annualRevenue": 4100000,
+    "createdDate": "2024-05-30",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Natalie", "lastName": "Kim", "email": "natalie@burwoodmedical.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Burwood Medical Supplies — procurement system", "stage": "closedwon", "amount": 52000, "closeDate": "2026-02-20", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "fremantle-seafoods",
+    "name": "Fremantle Seafoods",
+    "domain": "fremantleseafoods.example.com",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Fremantle",
+    "state": "WA",
+    "postcode": "6160",
+    "phone": "+61 8 9335 7711",
+    "employees": 29,
+    "annualRevenue": 5800000,
+    "createdDate": "2024-03-25",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Phillip", "lastName": "Nguyen", "email": "phillip@fremantleseafoods.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Fremantle Seafoods — cold-chain tracking system", "stage": "closedwon", "amount": 71000, "closeDate": "2026-01-25", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "mitcham-legal-group",
+    "name": "Mitcham Legal Group",
+    "domain": "mitchamlegal.example.com",
+    "industry": "LEGAL_SERVICES",
+    "city": "Mitcham",
+    "state": "SA",
+    "postcode": "5062",
+    "phone": "+61 8 8271 3344",
+    "employees": 8,
+    "annualRevenue": 1400000,
+    "createdDate": "2024-08-10",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Alison", "lastName": "Pearce", "email": "alison@mitchamlegal.example.com", "jobTitle": "Senior Partner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Mitcham Legal Group — document management system", "stage": "closedwon", "amount": 29000, "closeDate": "2026-02-08", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "belconnen-construction",
+    "name": "Belconnen Construction Group",
+    "domain": "belconnenconstruction.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Belconnen",
+    "state": "ACT",
+    "postcode": "2617",
+    "phone": "+61 2 6251 9944",
+    "employees": 36,
+    "annualRevenue": 7800000,
+    "createdDate": "2024-02-05",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Conrad", "lastName": "Park", "email": "conrad@belconnenconstruction.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Belconnen Construction — project cost management system", "stage": "closedwon", "amount": 93000, "closeDate": "2026-03-05", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "riverina-irrigators",
+    "name": "Riverina Irrigators Co-op",
+    "domain": "riverinairrigators.example.com",
+    "industry": "FARMING",
+    "city": "Wagga Wagga",
+    "state": "NSW",
+    "postcode": "2650",
+    "phone": "+61 2 6922 4411",
+    "employees": 30,
+    "annualRevenue": 5600000,
+    "createdDate": "2024-01-20",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Catherine", "lastName": "Doyle", "email": "catherine@riverinairrigators.example.com", "jobTitle": "CEO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Riverina Irrigators — water allocation monitoring system", "stage": "closedwon", "amount": 79000, "closeDate": "2026-01-15", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "dandenong-logistics",
+    "name": "Dandenong Logistics Group",
+    "domain": "dandenonglogistics.example.com",
+    "industry": "TRANSPORTATION_TRUCKING_RAILROAD",
+    "city": "Dandenong",
+    "state": "VIC",
+    "postcode": "3175",
+    "phone": "+61 3 9793 2200",
+    "employees": 24,
+    "annualRevenue": 5100000,
+    "createdDate": "2026-03-01",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Priya", "lastName": "Anand", "email": "priya@dandenonglogistics.example.com", "jobTitle": "Ops Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Dandenong Logistics — fleet analytics dashboard", "stage": "contractsent", "amount": 44000, "closeDate": "2026-06-10", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "coogee-digital",
+    "name": "Coogee Digital Agency",
+    "domain": "coogeedigital.example.com",
+    "industry": "INFORMATION_TECHNOLOGY_AND_SERVICES",
+    "city": "Coogee",
+    "state": "NSW",
+    "postcode": "2034",
+    "phone": "+61 2 9664 7788",
+    "employees": 12,
+    "annualRevenue": 2200000,
+    "createdDate": "2026-02-15",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Liam", "lastName": "Wilson", "email": "liam@coogeedigital.example.com", "jobTitle": "CEO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Coogee Digital Agency — marketing automation platform", "stage": "presentationscheduled", "amount": 32000, "closeDate": "2026-07-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "townsville-solar",
+    "name": "Townsville Solar Installations",
+    "domain": "townsvillesolar.example.com",
+    "industry": "RENEWABLES_ENVIRONMENT",
+    "city": "Townsville",
+    "state": "QLD",
+    "postcode": "4810",
+    "phone": "+61 7 4772 5588",
+    "employees": 16,
+    "annualRevenue": 2800000,
+    "createdDate": "2026-01-20",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Jasmine", "lastName": "Burke", "email": "jasmine@townsvillesolar.example.com", "jobTitle": "Sales Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Townsville Solar — installation management system", "stage": "qualifiedtobuy", "amount": 39000, "closeDate": "2026-08-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "wembley-retail-chain",
+    "name": "Wembley Retail Chain",
+    "domain": "wembleyretail.example.com",
+    "industry": "RETAIL",
+    "city": "Wembley",
+    "state": "WA",
+    "postcode": "6014",
+    "phone": "+61 8 9382 4411",
+    "employees": 45,
+    "annualRevenue": 9800000,
+    "createdDate": "2026-02-01",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Sandra", "lastName": "McAllister", "email": "sandra@wembleyretail.example.com", "jobTitle": "CFO", "primary": true },
+      { "firstName": "Derek", "lastName": "McAllister", "email": "derek@wembleyretail.example.com", "jobTitle": "CEO", "primary": false }
+    ],
+    "deals": [
+      { "name": "Wembley Retail Chain — multi-store POS integration", "stage": "decisionmakerboughtin", "amount": 112000, "closeDate": "2026-06-30", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "alice-springs-tours",
+    "name": "Alice Springs Adventure Tours",
+    "domain": "alicespringstours.example.com",
+    "industry": "LEISURE_TRAVEL_TOURISM",
+    "city": "Alice Springs",
+    "state": "NT",
+    "postcode": "0870",
+    "phone": "+61 8 8952 7744",
+    "employees": 9,
+    "annualRevenue": 850000,
+    "createdDate": "2026-04-01",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Johnno", "lastName": "Atkins", "email": "johnno@alicespringstours.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Alice Springs Adventure Tours — booking and CRM system", "stage": "appointmentscheduled", "amount": 14000, "closeDate": "2026-07-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "springvale-manufacturing",
+    "name": "Springvale Manufacturing Co",
+    "domain": "springvalemanufacturing.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Springvale",
+    "state": "VIC",
+    "postcode": "3171",
+    "phone": "+61 3 9547 6655",
+    "employees": 38,
+    "annualRevenue": 8200000,
+    "createdDate": "2025-12-15",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Paul", "lastName": "Marchetti", "email": "paul@springvalemanufacturing.example.com", "jobTitle": "COO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Springvale Manufacturing — ERP integration project", "stage": "contractsent", "amount": 98000, "closeDate": "2026-06-25", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "bondi-health-club",
+    "name": "Bondi Health Club",
+    "domain": "bondihealthclub.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Bondi",
+    "state": "NSW",
+    "postcode": "2026",
+    "phone": "+61 2 9365 8811",
+    "employees": 20,
+    "annualRevenue": 3100000,
+    "createdDate": "2026-01-10",
+    "inXero": false,
+    "lifecycleStage": "marketingqualifiedlead",
+    "contacts": [
+      { "firstName": "Zoe", "lastName": "Harrison", "email": "zoe@bondihealthclub.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Bondi Health Club — member engagement platform", "stage": "qualifiedtobuy", "amount": 41000, "closeDate": "2026-09-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "port-adelaide-marina",
+    "name": "Samphire Point Marine Services",
+    "domain": "samphirepointmarine.example.com",
+    "industry": "LEISURE_TRAVEL_TOURISM",
+    "city": "Port Adelaide",
+    "state": "SA",
+    "postcode": "5015",
+    "phone": "+61 8 8447 2233",
+    "employees": 14,
+    "annualRevenue": 1900000,
+    "createdDate": "2026-03-10",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Frank", "lastName": "Salter", "email": "frank@samphirepointmarine.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Samphire Point Marine — marina management system", "stage": "presentationscheduled", "amount": 25000, "closeDate": "2026-07-10", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "tuggeranong-law",
+    "name": "Tuggeranong Law Practice",
+    "domain": "tuggeranonglegal.example.com",
+    "industry": "LEGAL_SERVICES",
+    "city": "Tuggeranong",
+    "state": "ACT",
+    "postcode": "2900",
+    "phone": "+61 2 6293 7755",
+    "employees": 7,
+    "annualRevenue": 1200000,
+    "createdDate": "2026-04-05",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Robyn", "lastName": "Chambers", "email": "robyn@tuggeranonglegal.example.com", "jobTitle": "Principal", "primary": true }
+    ],
+    "deals": [
+      { "name": "Tuggeranong Law Practice — practice management software", "stage": "appointmentscheduled", "amount": 18000, "closeDate": "2026-08-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "east-perth-architects",
+    "name": "East Perth Architects Studio",
+    "domain": "eastpertharchitects.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "East Perth",
+    "state": "WA",
+    "postcode": "6004",
+    "phone": "+61 8 9221 3388",
+    "employees": 11,
+    "annualRevenue": 2100000,
+    "createdDate": "2026-02-20",
+    "inXero": false,
+    "lifecycleStage": "marketingqualifiedlead",
+    "contacts": [
+      { "firstName": "Isabelle", "lastName": "Laurent", "email": "isabelle@eastpertharchitects.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "East Perth Architects — project tracking dashboard", "stage": "qualifiedtobuy", "amount": 27000, "closeDate": "2026-09-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "southbank-events",
+    "name": "Southbank Events & Catering",
+    "domain": "southbankevents.example.com",
+    "industry": "RESTAURANTS",
+    "city": "Southbank",
+    "state": "VIC",
+    "postcode": "3006",
+    "phone": "+61 3 9699 5544",
+    "employees": 26,
+    "annualRevenue": 4600000,
+    "createdDate": "2026-01-05",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Charlotte", "lastName": "Reid", "email": "charlotte@southbankevents.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Southbank Events — event management platform", "stage": "contractsent", "amount": 58000, "closeDate": "2026-06-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "port-macquarie-resorts",
+    "name": "Port Macquarie Coastal Resorts",
+    "domain": "pmcoastalresorts.example.com",
+    "industry": "LEISURE_TRAVEL_TOURISM",
+    "city": "Port Macquarie",
+    "state": "NSW",
+    "postcode": "2444",
+    "phone": "+61 2 6583 5511",
+    "employees": 32,
+    "annualRevenue": 6900000,
+    "createdDate": "2026-03-15",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Matthew", "lastName": "Doyle", "email": "matthew@pmcoastalresorts.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Port Macquarie Coastal Resorts — reservation and revenue management", "stage": "decisionmakerboughtin", "amount": 77000, "closeDate": "2026-07-05", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "bairnsdale-heating",
+    "name": "Bairnsdale Heating & Cooling",
+    "domain": "bairnsdalehvac.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Bairnsdale",
+    "state": "VIC",
+    "postcode": "3875",
+    "phone": "+61 3 5152 6633",
+    "employees": 10,
+    "annualRevenue": 1600000,
+    "createdDate": "2026-04-10",
+    "inXero": false,
+    "lifecycleStage": "marketingqualifiedlead",
+    "contacts": [
+      { "firstName": "Tim", "lastName": "Petrov", "email": "tim@bairnsdalehvac.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Bairnsdale Heating & Cooling — job scheduling system", "stage": "presentationscheduled", "amount": 21000, "closeDate": "2026-08-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "devonport-seafood-market",
+    "name": "Devonport Seafood Market",
+    "domain": "devonportseafood.example.com",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Devonport",
+    "state": "TAS",
+    "postcode": "7310",
+    "phone": "+61 3 6424 8811",
+    "employees": 16,
+    "annualRevenue": 2400000,
+    "createdDate": "2026-02-10",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Kieran", "lastName": "Murphy", "email": "kieran@devonportseafood.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Devonport Seafood Market — wholesale ordering system", "stage": "appointmentscheduled", "amount": 29000, "closeDate": "2026-09-10", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "coolangatta-surf-school",
+    "name": "Coolangatta Surf School",
+    "domain": "coolangattasurf.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Coolangatta",
+    "state": "QLD",
+    "postcode": "4225",
+    "phone": "+61 7 5536 2211",
+    "employees": 7,
+    "annualRevenue": 580000,
+    "createdDate": "2026-04-20",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Dylan", "lastName": "Costa", "email": "dylan@coolangattasurf.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Coolangatta Surf School — booking and lesson management", "stage": "qualifiedtobuy", "amount": 8500, "closeDate": "2026-08-05", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "auburn-auto-dealership",
+    "name": "Auburn Automotive Group",
+    "domain": "auburnautos.example.com",
+    "industry": "AUTOMOTIVE",
+    "city": "Auburn",
+    "state": "NSW",
+    "postcode": "2144",
+    "phone": "+61 2 9646 8822",
+    "employees": 50,
+    "annualRevenue": 22000000,
+    "createdDate": "2025-09-01",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Simon", "lastName": "Aboud", "email": "simon@auburnautos.example.com", "jobTitle": "Dealer Principal", "primary": true }
+    ],
+    "deals": [
+      { "name": "Auburn Automotive Group — dealer management system", "stage": "closedlost", "amount": 145000, "closeDate": "2025-12-10", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "moorabbin-packaging",
+    "name": "Moorabbin Packaging Solutions",
+    "domain": "moorabbinpackaging.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Moorabbin",
+    "state": "VIC",
+    "postcode": "3189",
+    "phone": "+61 3 9532 7711",
+    "employees": 35,
+    "annualRevenue": 6300000,
+    "createdDate": "2025-07-15",
+    "inXero": false,
+    "lifecycleStage": "marketingqualifiedlead",
+    "contacts": [
+      { "firstName": "Rosa", "lastName": "Conti", "email": "rosa@moorabbinpackaging.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Moorabbin Packaging — production automation quote", "stage": "closedlost", "amount": 78000, "closeDate": "2025-11-30", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "mt-isa-water",
+    "name": "Mt Isa Water Services",
+    "domain": "mtisawater.example.com",
+    "industry": "RENEWABLES_ENVIRONMENT",
+    "city": "Mount Isa",
+    "state": "QLD",
+    "postcode": "4825",
+    "phone": "+61 7 4743 9900",
+    "employees": 28,
+    "annualRevenue": 5400000,
+    "createdDate": "2025-08-10",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Barry", "lastName": "Simmons", "email": "barry@mtisawater.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Mt Isa Water Services — infrastructure monitoring system", "stage": "closedlost", "amount": 95000, "closeDate": "2025-10-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "liverpool-electrical",
+    "name": "Liverpool Electrical Contractors",
+    "domain": "liverpoolelectrical.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Liverpool",
+    "state": "NSW",
+    "postcode": "2170",
+    "phone": "+61 2 9602 8855",
+    "employees": 19,
+    "annualRevenue": 3200000,
+    "createdDate": "2025-10-01",
+    "inXero": false,
+    "lifecycleStage": "lead",
+    "contacts": [
+      { "firstName": "Kevin", "lastName": "Murphy", "email": "kevin@liverpoolelectrical.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Liverpool Electrical — electrical compliance platform", "stage": "closedlost", "amount": 41000, "closeDate": "2026-02-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "tropicana-fitouts",
+    "name": "Tropicana Commercial Fitouts",
+    "domain": "tropicanafitouts.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Cairns",
+    "state": "QLD",
+    "postcode": "4870",
+    "phone": "+61 7 4051 8800",
+    "employees": 17,
+    "annualRevenue": 3100000,
+    "createdDate": "2024-03-10",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Marcus", "lastName": "Tan", "email": "accounts@tropicanafitouts.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Tropicana Fitouts — retail refit stage 1", "stage": "closedwon", "amount": 52000, "closeDate": "2026-03-02", "invoice": "awaiting-payment" },
+      { "name": "Tropicana Fitouts — retail refit stage 2", "stage": "qualifiedtobuy", "amount": 61000, "closeDate": "2026-07-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "blacktown-plumbers",
+    "name": "Blacktown Plumbing Services",
+    "domain": "blacktownplumbing.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Blacktown",
+    "state": "NSW",
+    "postcode": "2148",
+    "phone": "+61 2 9671 5588",
+    "employees": 13,
+    "annualRevenue": 1950000,
+    "createdDate": "2024-09-18",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Ivan", "lastName": "Petrov", "email": "ivan@blacktownplumbing.example.com", "jobTitle": "Owner", "primary": true }
+    ],
+    "deals": [
+      { "name": "Blacktown Plumbing — job quoting and invoicing system", "stage": "closedwon", "amount": 23000, "closeDate": "2026-02-18", "invoice": "awaiting-payment" },
+      { "name": "Blacktown Plumbing — service contract renewal 2026", "stage": "appointmentscheduled", "amount": 25000, "closeDate": "2026-08-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "mornington-wineries",
+    "name": "Mornington Peninsula Wineries",
+    "domain": "morningtonwineries.example.com",
+    "industry": "WINE_AND_SPIRITS",
+    "city": "Mornington",
+    "state": "VIC",
+    "postcode": "3931",
+    "phone": "+61 3 5975 4433",
+    "employees": 21,
+    "annualRevenue": 4200000,
+    "createdDate": "2024-06-25",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Stephanie", "lastName": "Dupont", "email": "stephanie@morningtonwineries.example.com", "jobTitle": "GM", "primary": true }
+    ],
+    "deals": [
+      { "name": "Mornington Peninsula Wineries — cellar door POS upgrade", "stage": "closedwon", "amount": 38000, "closeDate": "2026-02-28", "invoice": "awaiting-payment" },
+      { "name": "Mornington Peninsula Wineries — export management module", "stage": "presentationscheduled", "amount": 42000, "closeDate": "2026-08-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "sunshine-coast-builders",
+    "name": "Sunshine Coast Custom Builders",
+    "domain": "sunshinecoastbuilders.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Maroochydore",
+    "state": "QLD",
+    "postcode": "4558",
+    "phone": "+61 7 5443 8822",
+    "employees": 28,
+    "annualRevenue": 5700000,
+    "createdDate": "2024-07-12",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Trevor", "lastName": "Sommers", "email": "trevor@sunshinecoastbuilders.example.com", "jobTitle": "Director", "primary": true },
+      { "firstName": "Jenny", "lastName": "Sommers", "email": "jenny@sunshinecoastbuilders.example.com", "jobTitle": "Office Manager", "primary": false }
+    ],
+    "deals": [
+      { "name": "Sunshine Coast Custom Builders — construction project portal", "stage": "closedwon", "amount": 61000, "closeDate": "2026-01-20", "invoice": "awaiting-payment" },
+      { "name": "Sunshine Coast Custom Builders — subcontractor management add-on", "stage": "qualifiedtobuy", "amount": 25000, "closeDate": "2026-09-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-declining"
+  },
+  {
+    "key": "tamworth-rural-supplies",
+    "name": "Tamworth Rural Supplies",
+    "domain": "tamworthrural.example.com",
+    "industry": "FARMING",
+    "city": "Tamworth",
+    "state": "NSW",
+    "postcode": "2340",
+    "phone": "+61 2 6766 4411",
+    "employees": 20,
+    "annualRevenue": 3800000,
+    "createdDate": "2024-08-03",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Warren", "lastName": "Gibbs", "email": "warren@tamworthrural.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Tamworth Rural Supplies — livestock tracking and inventory", "stage": "closedwon", "amount": 47000, "closeDate": "2026-03-14", "invoice": "awaiting-payment" },
+      { "name": "Tamworth Rural Supplies — online wholesale ordering portal", "stage": "appointmentscheduled", "amount": 33000, "closeDate": "2026-10-01", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "karratha-civil",
+    "name": "Karratha Civil Contractors",
+    "domain": "karrathacivil.example.com",
+    "industry": "CONSTRUCTION",
+    "city": "Karratha",
+    "state": "WA",
+    "postcode": "6714",
+    "phone": "+61 8 9185 6644",
+    "employees": 62,
+    "annualRevenue": 14000000,
+    "createdDate": "2024-04-15",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Glenn", "lastName": "McCormack", "email": "glenn@karrathacivil.example.com", "jobTitle": "Project Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Karratha Civil Contractors — project finance and claims system", "stage": "closedwon", "amount": 175000, "closeDate": "2026-02-10", "invoice": "awaiting-payment" },
+      { "name": "Karratha Civil Contractors — HSE compliance module", "stage": "presentationscheduled", "amount": 45000, "closeDate": "2026-09-20", "invoice": "none" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "glenelg-accountants",
+    "name": "Glenelg Business Accountants",
+    "domain": "glenelgaccountants.example.com",
+    "industry": "LEGAL_SERVICES",
+    "city": "Glenelg",
+    "state": "SA",
+    "postcode": "5045",
+    "phone": "+61 8 8294 5522",
+    "employees": 6,
+    "annualRevenue": 920000,
+    "createdDate": "2024-10-12",
+    "inXero": true,
+    "lifecycleStage": "customer",
+    "contacts": [
+      { "firstName": "Fiona", "lastName": "Stark", "email": "fiona@glenelgaccountants.example.com", "jobTitle": "Principal", "primary": true }
+    ],
+    "deals": [
+      { "name": "Glenelg Business Accountants — workflow automation suite", "stage": "closedwon", "amount": 15500, "closeDate": "2026-03-05", "invoice": "awaiting-payment" }
+    ],
+    "invoiceProfile": "active-healthy"
+  },
+  {
+    "key": "gosford-solar-farm",
+    "name": "Gosford Solar Farm Operations",
+    "domain": "gosfordsolar.example.com",
+    "industry": "RENEWABLES_ENVIRONMENT",
+    "city": "Gosford",
+    "state": "NSW",
+    "postcode": "2250",
+    "phone": "+61 2 4323 8855",
+    "employees": 14,
+    "annualRevenue": 2700000,
+    "createdDate": "2026-03-20",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Nathan", "lastName": "Fielding", "email": "nathan@gosfordsolar.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Gosford Solar Farm — generation monitoring dashboard", "stage": "contractsent", "amount": 34000, "closeDate": "2026-07-25", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "dubbo-industrial-services",
+    "name": "Dubbo Industrial Services",
+    "domain": "dubboindustrial.example.com",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Dubbo",
+    "state": "NSW",
+    "postcode": "2830",
+    "phone": "+61 2 6882 5544",
+    "employees": 27,
+    "annualRevenue": 4900000,
+    "createdDate": "2026-02-28",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Les", "lastName": "Carmichael", "email": "les@dubboindustrial.example.com", "jobTitle": "GM", "primary": true },
+      { "firstName": "Pat", "lastName": "Carmichael", "email": "pat@dubboindustrial.example.com", "jobTitle": "Finance Manager", "primary": false }
+    ],
+    "deals": [
+      { "name": "Dubbo Industrial Services — asset maintenance platform", "stage": "decisionmakerboughtin", "amount": 62000, "closeDate": "2026-06-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "wattle-bay-aged-care",
+    "name": "Wattle Bay Aged Care Services",
+    "domain": "wattlebayagedcare.example.com",
+    "industry": "HEALTH_WELLNESS_AND_FITNESS",
+    "city": "Wattle Bay",
+    "state": "QLD",
+    "postcode": "4020",
+    "phone": "+61 7 3883 5566",
+    "employees": 32,
+    "annualRevenue": 6100000,
+    "createdDate": "2026-04-12",
+    "inXero": false,
+    "lifecycleStage": "opportunity",
+    "contacts": [
+      { "firstName": "Maureen", "lastName": "Fitzgerald", "email": "maureen@wattlebayagedcare.example.com", "jobTitle": "CEO", "primary": true }
+    ],
+    "deals": [
+      { "name": "Wattle Bay Aged Care Services — resident care management system", "stage": "qualifiedtobuy", "amount": 55000, "closeDate": "2026-08-10", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "heidelberg-printing-group",
+    "name": "Heidelberg Printing Group",
+    "domain": "heidelbergprinting.example.com",
+    "industry": "PRINTING",
+    "city": "Heidelberg",
+    "state": "VIC",
+    "postcode": "3084",
+    "phone": "+61 3 9455 8833",
+    "employees": 18,
+    "annualRevenue": 3300000,
+    "createdDate": "2026-03-25",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Theo", "lastName": "Bergmann", "email": "theo@heidelbergprinting.example.com", "jobTitle": "Director", "primary": true }
+    ],
+    "deals": [
+      { "name": "Heidelberg Printing Group — digital workflow automation", "stage": "contractsent", "amount": 37000, "closeDate": "2026-07-30", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  },
+  {
+    "key": "gladstone-ports-consulting",
+    "name": "Gladstone Ports Consulting",
+    "domain": "gladstoneconsulting.example.com",
+    "industry": "TRANSPORTATION_TRUCKING_RAILROAD",
+    "city": "Gladstone",
+    "state": "QLD",
+    "postcode": "4680",
+    "phone": "+61 7 4972 6611",
+    "employees": 11,
+    "annualRevenue": 1800000,
+    "createdDate": "2025-06-10",
+    "inXero": false,
+    "lifecycleStage": "salesqualifiedlead",
+    "contacts": [
+      { "firstName": "Colleen", "lastName": "Humphrey", "email": "colleen@gladstoneconsulting.example.com", "jobTitle": "Principal Consultant", "primary": true }
+    ],
+    "deals": [
+      { "name": "Gladstone Ports Consulting — logistics analytics platform", "stage": "closedlost", "amount": 53000, "closeDate": "2025-10-15", "invoice": "none" }
+    ],
+    "invoiceProfile": "prospect-none"
+  }
+]

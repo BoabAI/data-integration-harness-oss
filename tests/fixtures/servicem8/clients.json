@@ -1,0 +1,47 @@
+[
+  {
+    "uuid": "c1-abcd-0001",
+    "active": 1,
+    "name": "Marina Bay Boats",
+    "abn_number": "11223344556",
+    "email": "ops@marinabay.example",
+    "mobile": "0312345678",
+    "phone": "0398765432",
+    "address": "12 Pier Rd",
+    "city": "Melbourne",
+    "state": "VIC",
+    "post_code": "3000",
+    "country": "Australia",
+    "edit_date": "2026-04-17 08:00:00"
+  },
+  {
+    "uuid": "c1-abcd-0002",
+    "active": 1,
+    "name": "Northside Plumbing",
+    "abn_number": null,
+    "email": "hello@northsideplumb.example",
+    "mobile": null,
+    "phone": null,
+    "address": null,
+    "city": null,
+    "state": null,
+    "post_code": null,
+    "country": null,
+    "edit_date": "2026-04-17 08:05:00"
+  },
+  {
+    "uuid": "c1-abcd-0003",
+    "active": 0,
+    "name": "Old Harbour Co",
+    "abn_number": null,
+    "email": null,
+    "mobile": null,
+    "phone": null,
+    "address": null,
+    "city": null,
+    "state": null,
+    "post_code": null,
+    "country": null,
+    "edit_date": "2026-01-02 09:00:00"
+  }
+]

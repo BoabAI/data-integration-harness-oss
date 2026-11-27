@@ -1,0 +1,33 @@
+{
+  "Invoices": [
+    {
+      "InvoiceID": "inv-001",
+      "InvoiceNumber": "INV-0042",
+      "Type": "ACCREC",
+      "Status": "AUTHORISED",
+      "Contact": { "ContactID": "c-001" },
+      "Date": "/Date(1711929600000+0000)/",
+      "DueDate": "2024-04-30",
+      "Total": 8200.00,
+      "AmountDue": 8200.00,
+      "Reference": "Hull service March",
+      "CurrencyCode": "AUD",
+      "LineItems": [
+        {
+          "Description": "Hull cleaning and antifoul",
+          "Quantity": 1,
+          "UnitAmount": 5500.00,
+          "LineAmount": 5500.00,
+          "AccountCode": "200"
+        },
+        {
+          "Description": "Propeller inspection",
+          "Quantity": 1,
+          "UnitAmount": 2700.00,
+          "LineAmount": 2700.00,
+          "AccountCode": "200"
+        }
+      ]
+    }
+  ]
+}

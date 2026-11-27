@@ -1,0 +1,57 @@
+[
+  {
+    "staffKey": "liam-anderson",
+    "properties": {
+      "first": "Liam",
+      "last": "Anderson",
+      "email": "liam@example.com",
+      "mobile": "0300100001",
+      "security_role": "Owner",
+      "active": 1
+    }
+  },
+  {
+    "staffKey": "sophie-nguyen",
+    "properties": {
+      "first": "Sophie",
+      "last": "Nguyen",
+      "email": "sophie@example.com",
+      "mobile": "0300100002",
+      "security_role": "Manager",
+      "active": 1
+    }
+  },
+  {
+    "staffKey": "jack-thompson",
+    "properties": {
+      "first": "Jack",
+      "last": "Thompson",
+      "email": "jack@example.com",
+      "mobile": "0300100003",
+      "security_role": "Technician",
+      "active": 1
+    }
+  },
+  {
+    "staffKey": "mia-roberts",
+    "properties": {
+      "first": "Mia",
+      "last": "Roberts",
+      "email": "mia@example.com",
+      "mobile": "0300100004",
+      "security_role": "Technician",
+      "active": 1
+    }
+  },
+  {
+    "staffKey": "ethan-williams",
+    "properties": {
+      "first": "Ethan",
+      "last": "Williams",
+      "email": "ethan@example.com",
+      "mobile": "0300100005",
+      "security_role": "Technician",
+      "active": 1
+    }
+  }
+]

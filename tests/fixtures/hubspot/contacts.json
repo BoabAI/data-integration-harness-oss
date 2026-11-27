@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "id": "101",
+      "properties": {
+        "firstname": "Sarah", "lastname": "Chen",
+        "email": "sarah@example.com", "phone": "0312345678",
+        "company": "Quandong Solar", "hs_object_id": "101",
+        "createdate": "2026-01-15T10:00:00.000Z",
+        "lastmodifieddate": "2026-03-20T14:30:00.000Z"
+      },
+      "createdAt": "2026-01-15T10:00:00.000Z", "updatedAt": "2026-03-20T14:30:00.000Z"
+    },
+    {
+      "id": "102",
+      "properties": {
+        "firstname": "James", "lastname": "Murray",
+        "email": "james@wattlebirdengineering.example.com", "phone": "0398765432",
+        "company": "Wattlebird Engineering", "hs_object_id": "102",
+        "createdate": "2026-02-01T09:00:00.000Z",
+        "lastmodifieddate": "2026-03-25T11:00:00.000Z"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z", "updatedAt": "2026-03-25T11:00:00.000Z"
+    },
+    {
+      "id": "103",
+      "properties": {
+        "firstname": "Emma", "lastname": null,
+        "email": null, "phone": null, "company": null, "hs_object_id": "103",
+        "createdate": "2026-03-01T08:00:00.000Z",
+        "lastmodifieddate": "2026-03-01T08:00:00.000Z"
+      },
+      "createdAt": "2026-03-01T08:00:00.000Z", "updatedAt": "2026-03-01T08:00:00.000Z"
+    }
+  ],
+  "paging": { "next": { "after": "103", "link": "https://api.hubapi.com/crm/v3/objects/contacts?after=103" } }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "uuid": "m-0001",
+    "job_uuid": "j-0001",
+    "name": "Brass gate valve 20mm",
+    "description": "Reliance brass gate valve, 20mm",
+    "quantity": 1,
+    "cost": 35.00,
+    "price": 85.00,
+    "tax_rate": 0.10,
+    "category_uuid": "cat-plumb",
+    "edit_date": "2026-04-17 08:02:00"
+  },
+  {
+    "uuid": "m-0002",
+    "job_uuid": "j-0001",
+    "name": "Teflon tape",
+    "description": "",
+    "quantity": 2,
+    "cost": 2.50,
+    "price": 6.00,
+    "tax_rate": 0.10,
+    "category_uuid": "cat-plumb",
+    "edit_date": "2026-04-17 08:02:30"
+  },
+  {
+    "uuid": "m-0003",
+    "job_uuid": "j-0002",
+    "name": "Gate valve (replacement)",
+    "description": "On-site swap",
+    "quantity": 1,
+    "cost": 35.00,
+    "price": 85.00,
+    "tax_rate": 0.10,
+    "category_uuid": "cat-plumb",
+    "edit_date": "2026-04-17 09:00:00"
+  },
+  {
+    "uuid": "m-0004",
+    "job_uuid": "j-0002",
+    "name": "Pressure test kit (hire)",
+    "description": null,
+    "quantity": 1,
+    "cost": 0,
+    "price": 50.00,
+    "tax_rate": null,
+    "category_uuid": null,
+    "edit_date": "2026-04-17 09:05:00"
+  },
+  {
+    "uuid": "m-0005",
+    "job_uuid": "j-0003",
+    "name": "Circuit breaker 32A",
+    "description": "Clipsal C32",
+    "quantity": 3,
+    "cost": 18.00,
+    "price": 42.00,
+    "tax_rate": 0.10,
+    "category_uuid": "cat-elec",
+    "edit_date": "2026-03-20 14:15:00"
+  },
+  {
+    "uuid": "m-0006",
+    "job_uuid": "j-0003",
+    "name": "Switchboard labelling kit",
+    "description": null,
+    "quantity": 1,
+    "cost": null,
+    "price": 25.00,
+    "tax_rate": 0.10,
+    "category_uuid": "cat-elec",
+    "edit_date": "2026-03-20 14:20:00"
+  }
+]

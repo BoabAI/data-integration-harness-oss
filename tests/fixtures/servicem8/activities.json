@@ -1,0 +1,52 @@
+[
+  {
+    "uuid": "a-0001",
+    "job_uuid": "j-0001",
+    "staff_uuid": "s-alice",
+    "start_date": "2026-04-10 08:30:00",
+    "end_date": "2026-04-10 09:15:00",
+    "activity_was_scheduled": 1,
+    "activity_type": "SiteVisit",
+    "edit_date": "2026-04-10 09:15:05"
+  },
+  {
+    "uuid": "a-0002",
+    "job_uuid": "j-0002",
+    "staff_uuid": "s-alice",
+    "start_date": "2026-04-12 07:00:00",
+    "end_date": "2026-04-12 11:30:00",
+    "activity_was_scheduled": 1,
+    "activity_type": "SiteVisit",
+    "edit_date": "2026-04-12 11:30:10"
+  },
+  {
+    "uuid": "a-0003",
+    "job_uuid": "j-0002",
+    "staff_uuid": "s-bob",
+    "start_date": "2026-04-12 07:00:00",
+    "end_date": "2026-04-12 11:30:00",
+    "activity_was_scheduled": 1,
+    "activity_type": "SiteVisit",
+    "edit_date": "2026-04-12 11:30:10"
+  },
+  {
+    "uuid": "a-0004",
+    "job_uuid": "j-0003",
+    "staff_uuid": "s-alice",
+    "start_date": "2026-03-20 08:00:00",
+    "end_date": "2026-03-20 15:00:00",
+    "activity_was_scheduled": 0,
+    "activity_type": "AdhocVisit",
+    "edit_date": "2026-03-20 15:00:15"
+  },
+  {
+    "uuid": "a-0005",
+    "job_uuid": null,
+    "staff_uuid": "s-bob",
+    "start_date": "2026-04-15 09:00:00",
+    "end_date": null,
+    "activity_was_scheduled": 1,
+    "activity_type": "Break",
+    "edit_date": "2026-04-15 09:00:01"
+  }
+]

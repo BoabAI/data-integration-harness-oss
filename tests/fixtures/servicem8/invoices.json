@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "i-0001",
+    "company_uuid": "c1-abcd-0001",
+    "job_uuid": "j-0002",
+    "invoice_number": "INV-1002",
+    "invoice_status": "Sent",
+    "invoice_date": "2026-04-13",
+    "due_date": "2026-05-13",
+    "total_amount": 1250.50,
+    "amount_outstanding": 1250.50,
+    "edit_date": "2026-04-13 09:00:00"
+  },
+  {
+    "uuid": "i-0002",
+    "company_uuid": "c1-abcd-0002",
+    "job_uuid": "j-0003",
+    "invoice_number": "INV-1003",
+    "invoice_status": "Paid",
+    "invoice_date": "2026-03-20",
+    "due_date": "2026-04-20",
+    "total_amount": 880.00,
+    "amount_outstanding": 0,
+    "edit_date": "2026-03-25 11:00:00"
+  },
+  {
+    "uuid": "i-0003",
+    "company_uuid": "c1-abcd-0001",
+    "job_uuid": "j-0005",
+    "invoice_number": null,
+    "invoice_status": "Draft",
+    "invoice_date": null,
+    "due_date": null,
+    "total_amount": null,
+    "amount_outstanding": null,
+    "edit_date": "2026-04-02 09:00:00"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "Contacts": [
+    {
+      "ContactID": "c-001",
+      "Name": "Marina Bay Boats",
+      "EmailAddress": "info@marinabay.example",
+      "Phones": [
+        { "PhoneType": "DEFAULT", "PhoneNumber": "0312345678" },
+        { "PhoneType": "MOBILE", "PhoneNumber": "0398765432" }
+      ],
+      "ContactStatus": "ACTIVE",
+      "FirstName": "John",
+      "LastName": "Smith",
+      "AccountNumber": "MB001"
+    },
+    {
+      "ContactID": "c-002",
+      "Name": "Harbour Marina",
+      "EmailAddress": "contact@harbourmarina.example",
+      "Phones": [
+        { "PhoneType": "DEFAULT", "PhoneNumber": "0287654321" }
+      ],
+      "ContactStatus": "ACTIVE",
+      "FirstName": "Sarah",
+      "LastName": "Jones",
+      "AccountNumber": null
+    }
+  ]
+}

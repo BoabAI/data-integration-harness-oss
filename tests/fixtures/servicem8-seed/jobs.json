@@ -1,0 +1,222 @@
+[
+  {
+    "jobKey": "job-mbm-001",
+    "clientKey": "murray-bridge-motors",
+    "properties": {
+      "status": "Completed",
+      "job_address": "14 Bridge St, Murray Bridge SA 5253",
+      "work_done_description": "Workshop telematics install — 6 bays",
+      "date": "2025-11-03",
+      "total_invoice_amount": 4800
+    }
+  },
+  {
+    "jobKey": "job-mbm-002",
+    "clientKey": "murray-bridge-motors",
+    "properties": {
+      "status": "Work Order",
+      "job_address": "14 Bridge St, Murray Bridge SA 5253",
+      "work_done_description": "Quarterly diagnostic dashboard review",
+      "date": "2026-04-08",
+      "total_invoice_amount": 950
+    }
+  },
+  {
+    "jobKey": "job-bvw-001",
+    "clientKey": "barossa-valley-wines",
+    "properties": {
+      "status": "Completed",
+      "job_address": "221 Tanunda Rd, Tanunda SA 5352",
+      "work_done_description": "Cellar door POS integration + stock forecasting",
+      "date": "2025-09-15",
+      "total_invoice_amount": 12400
+    }
+  },
+  {
+    "jobKey": "job-bvw-002",
+    "clientKey": "barossa-valley-wines",
+    "properties": {
+      "status": "Quote",
+      "job_address": "221 Tanunda Rd, Tanunda SA 5352",
+      "work_done_description": "Barrel room humidity + temperature sensor network",
+      "date": "2026-04-15",
+      "total_invoice_amount": 7800
+    }
+  },
+  {
+    "jobKey": "job-gdp-001",
+    "clientKey": "glenelg-dental",
+    "properties": {
+      "status": "Completed",
+      "job_address": "8 Jetty Rd, Glenelg SA 5045",
+      "work_done_description": "Patient recall SMS automation",
+      "date": "2026-01-22",
+      "total_invoice_amount": 3200
+    }
+  },
+  {
+    "jobKey": "job-gdp-002",
+    "clientKey": "glenelg-dental",
+    "properties": {
+      "status": "Work Order",
+      "job_address": "8 Jetty Rd, Glenelg SA 5045",
+      "work_done_description": "Reception kiosk install + staff training",
+      "date": "2026-04-12",
+      "total_invoice_amount": 2100
+    }
+  },
+  {
+    "jobKey": "job-ws-001",
+    "clientKey": "whyalla-steel",
+    "properties": {
+      "status": "Completed",
+      "job_address": "45 Industrial Way, Whyalla SA 5600",
+      "work_done_description": "Predictive maintenance ML pilot — 3 presses",
+      "date": "2025-12-05",
+      "total_invoice_amount": 18600
+    }
+  },
+  {
+    "jobKey": "job-ws-002",
+    "clientKey": "whyalla-steel",
+    "properties": {
+      "status": "Quote",
+      "job_address": "45 Industrial Way, Whyalla SA 5600",
+      "work_done_description": "Expand predictive maintenance to remaining 4 presses",
+      "date": "2026-04-18",
+      "total_invoice_amount": 22400
+    }
+  },
+  {
+    "jobKey": "job-vhfm-001",
+    "clientKey": "victor-harbor-fish",
+    "properties": {
+      "status": "Completed",
+      "job_address": "2 Causeway Rd, Victor Harbor SA 5211",
+      "work_done_description": "Cold-chain temperature logging — retail + wholesale",
+      "date": "2026-02-10",
+      "total_invoice_amount": 5400
+    }
+  },
+  {
+    "jobKey": "job-rc-001",
+    "clientKey": "renmark-citrus",
+    "properties": {
+      "status": "Completed",
+      "job_address": "88 Orchard Ln, Renmark SA 5341",
+      "work_done_description": "Irrigation flow monitoring — 12 sectors",
+      "date": "2025-10-28",
+      "total_invoice_amount": 9600
+    }
+  },
+  {
+    "jobKey": "job-rc-002",
+    "clientKey": "renmark-citrus",
+    "properties": {
+      "status": "Work Order",
+      "job_address": "88 Orchard Ln, Renmark SA 5341",
+      "work_done_description": "Frost risk dashboard + SMS alerts",
+      "date": "2026-04-05",
+      "total_invoice_amount": 3900
+    }
+  },
+  {
+    "jobKey": "job-sg-001",
+    "clientKey": "stirling-garden",
+    "properties": {
+      "status": "Completed",
+      "job_address": "19 Mount Barker Rd, Stirling SA 5152",
+      "work_done_description": "Inventory + reorder automation",
+      "date": "2026-03-14",
+      "total_invoice_amount": 4100
+    }
+  },
+  {
+    "jobKey": "job-nad-001",
+    "clientKey": "norwood-auto",
+    "properties": {
+      "status": "Completed",
+      "job_address": "133 The Parade, Norwood SA 5067",
+      "work_done_description": "Online booking integration + SMS confirmations",
+      "date": "2026-02-02",
+      "total_invoice_amount": 2800
+    }
+  },
+  {
+    "jobKey": "job-cvop-001",
+    "clientKey": "clare-olives",
+    "properties": {
+      "status": "Quote",
+      "job_address": "40 Horrocks Hwy, Clare SA 5453",
+      "work_done_description": "Press throughput dashboard",
+      "date": "2026-04-14",
+      "total_invoice_amount": 6200
+    }
+  },
+  {
+    "jobKey": "job-pc-001",
+    "clientKey": "prospect-cafe",
+    "properties": {
+      "status": "Completed",
+      "job_address": "102 Prospect Rd, Prospect SA 5082",
+      "work_done_description": "POS + loyalty integration",
+      "date": "2025-12-18",
+      "total_invoice_amount": 3400
+    }
+  },
+  {
+    "jobKey": "job-ahp-001",
+    "clientKey": "adelaide-hills-plumbing",
+    "properties": {
+      "status": "Completed",
+      "job_address": "7 Main St, Mount Barker SA 5251",
+      "work_done_description": "Emergency callout — burst mains Stirling Rd",
+      "date": "2026-03-22",
+      "total_invoice_amount": 1450
+    }
+  },
+  {
+    "jobKey": "job-ss-001",
+    "clientKey": "southern-sparkies",
+    "properties": {
+      "status": "Work Order",
+      "job_address": "22 Flinders Ave, Noarlunga SA 5168",
+      "work_done_description": "Switchboard upgrade — commercial tenant fitout",
+      "date": "2026-04-10",
+      "total_invoice_amount": 5600
+    }
+  },
+  {
+    "jobKey": "job-rr-001",
+    "clientKey": "reliable-roofing",
+    "properties": {
+      "status": "Quote",
+      "job_address": "305 Port Rd, Hindmarsh SA 5007",
+      "work_done_description": "Roof replacement — warehouse 900 sqm",
+      "date": "2026-04-17",
+      "total_invoice_amount": 48000
+    }
+  },
+  {
+    "jobKey": "job-kia-001",
+    "clientKey": "kangaroo-island-aircon",
+    "properties": {
+      "status": "Completed",
+      "job_address": "3 Dauncey St, Kingscote SA 5223",
+      "work_done_description": "Split system install — guesthouse (4 units)",
+      "date": "2026-01-08",
+      "total_invoice_amount": 8900
+    }
+  },
+  {
+    "jobKey": "job-al-001",
+    "clientKey": "adelaide-locksmiths",
+    "properties": {
+      "status": "Unsuccessful",
+      "job_address": "88 Grenfell St, Adelaide SA 5000",
+      "work_done_description": "Master key system quote — customer went elsewhere",
+      "date": "2026-03-01",
+      "total_invoice_amount": 0
+    }
+  }
+]

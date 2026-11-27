@@ -1,0 +1,13 @@
+.DS_Store
+.superpowers/
+.worktrees/
+node_modules/
+out/
+dist/
+*.db
+*.db-wal
+*.db-shm
+.env
+.xero-seed-tokens.json
+.env*
+!.env.example

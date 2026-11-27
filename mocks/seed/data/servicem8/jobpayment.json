@@ -1,0 +1,262 @@
+[
+  {
+    "uuid": "p-00001",
+    "invoice_uuid": "i-00001",
+    "job_uuid": "j-00003",
+    "amount": 4589.14,
+    "payment_date": "2026-06-10",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-06-10 00:00:00"
+  },
+  {
+    "uuid": "p-00002",
+    "invoice_uuid": "i-00002",
+    "job_uuid": "j-00004",
+    "amount": 288.43,
+    "payment_date": "2025-10-04",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2025-10-04 00:00:00"
+  },
+  {
+    "uuid": "p-00003",
+    "invoice_uuid": "i-00003",
+    "job_uuid": "j-00006",
+    "amount": 1439.96,
+    "payment_date": "2026-02-18",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-02-18 00:00:00"
+  },
+  {
+    "uuid": "p-00004",
+    "invoice_uuid": "i-00004",
+    "job_uuid": "j-00008",
+    "amount": 2114.27,
+    "payment_date": "2025-08-31",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2025-08-31 00:00:00"
+  },
+  {
+    "uuid": "p-00005",
+    "invoice_uuid": "i-00005",
+    "job_uuid": "j-00010",
+    "amount": 3866.11,
+    "payment_date": "2026-05-11",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2026-05-11 00:00:00"
+  },
+  {
+    "uuid": "p-00006",
+    "invoice_uuid": "i-00006",
+    "job_uuid": "j-00011",
+    "amount": 2418.77,
+    "payment_date": "2026-03-15",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-15 00:00:00"
+  },
+  {
+    "uuid": "p-00007",
+    "invoice_uuid": "i-00011",
+    "job_uuid": "j-00019",
+    "amount": 2718.03,
+    "payment_date": "2025-11-26",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2025-11-26 00:00:00"
+  },
+  {
+    "uuid": "p-00008",
+    "invoice_uuid": "i-00013",
+    "job_uuid": "j-00025",
+    "amount": 1921.03,
+    "payment_date": "2025-06-17",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2025-06-17 00:00:00"
+  },
+  {
+    "uuid": "p-00009",
+    "invoice_uuid": "i-00014",
+    "job_uuid": "j-00027",
+    "amount": 364.04,
+    "payment_date": "2026-05-07",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2026-05-07 00:00:00"
+  },
+  {
+    "uuid": "p-00010",
+    "invoice_uuid": "i-00016",
+    "job_uuid": "j-00029",
+    "amount": 3478.66,
+    "payment_date": "2026-01-31",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-01-31 00:00:00"
+  },
+  {
+    "uuid": "p-00011",
+    "invoice_uuid": "i-00018",
+    "job_uuid": "j-00031",
+    "amount": 2091.96,
+    "payment_date": "2026-03-30",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-30 00:00:00"
+  },
+  {
+    "uuid": "p-00012",
+    "invoice_uuid": "i-00019",
+    "job_uuid": "j-00035",
+    "amount": 3082.42,
+    "payment_date": "2026-05-11",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-05-11 00:00:00"
+  },
+  {
+    "uuid": "p-00013",
+    "invoice_uuid": "i-00020",
+    "job_uuid": "j-00036",
+    "amount": 3105.48,
+    "payment_date": "2025-11-03",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2025-11-03 00:00:00"
+  },
+  {
+    "uuid": "p-00014",
+    "invoice_uuid": "i-00021",
+    "job_uuid": "j-00037",
+    "amount": 4227.62,
+    "payment_date": "2026-03-15",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-15 00:00:00"
+  },
+  {
+    "uuid": "p-00015",
+    "invoice_uuid": "i-00023",
+    "job_uuid": "j-00040",
+    "amount": 2003.71,
+    "payment_date": "2025-09-10",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2025-09-10 00:00:00"
+  },
+  {
+    "uuid": "p-00016",
+    "invoice_uuid": "i-00024",
+    "job_uuid": "j-00041",
+    "amount": 1907.83,
+    "payment_date": "2026-03-13",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-13 00:00:00"
+  },
+  {
+    "uuid": "p-00017",
+    "invoice_uuid": "i-00025",
+    "job_uuid": "j-00048",
+    "amount": 2449.95,
+    "payment_date": "2026-04-07",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2026-04-07 00:00:00"
+  },
+  {
+    "uuid": "p-00018",
+    "invoice_uuid": "i-00028",
+    "job_uuid": "j-00053",
+    "amount": 3409.49,
+    "payment_date": "2025-12-06",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2025-12-06 00:00:00"
+  },
+  {
+    "uuid": "p-00019",
+    "invoice_uuid": "i-00029",
+    "job_uuid": "j-00055",
+    "amount": 3427.63,
+    "payment_date": "2025-12-31",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2025-12-31 00:00:00"
+  },
+  {
+    "uuid": "p-00020",
+    "invoice_uuid": "i-00030",
+    "job_uuid": "j-00056",
+    "amount": 1384.67,
+    "payment_date": "2026-02-08",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2026-02-08 00:00:00"
+  },
+  {
+    "uuid": "p-00021",
+    "invoice_uuid": "i-00031",
+    "job_uuid": "j-00058",
+    "amount": 4339.48,
+    "payment_date": "2025-08-16",
+    "payment_method": "Cash",
+    "notes": "Paid in full",
+    "edit_date": "2025-08-16 00:00:00"
+  },
+  {
+    "uuid": "p-00022",
+    "invoice_uuid": "i-00032",
+    "job_uuid": "j-00059",
+    "amount": 4455.86,
+    "payment_date": "2026-05-11",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-05-11 00:00:00"
+  },
+  {
+    "uuid": "p-00023",
+    "invoice_uuid": "i-00033",
+    "job_uuid": "j-00060",
+    "amount": 4907.08,
+    "payment_date": "2026-03-02",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-02 00:00:00"
+  },
+  {
+    "uuid": "p-00024",
+    "invoice_uuid": "i-00034",
+    "job_uuid": "j-00061",
+    "amount": 3398.5,
+    "payment_date": "2025-09-20",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2025-09-20 00:00:00"
+  },
+  {
+    "uuid": "p-00025",
+    "invoice_uuid": "i-00035",
+    "job_uuid": "j-00062",
+    "amount": 3134.33,
+    "payment_date": "2025-09-08",
+    "payment_method": "Card",
+    "notes": "Paid in full",
+    "edit_date": "2025-09-08 00:00:00"
+  },
+  {
+    "uuid": "p-00026",
+    "invoice_uuid": "i-00036",
+    "job_uuid": "j-00069",
+    "amount": 364.61,
+    "payment_date": "2026-05-07",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-05-07 00:00:00"
+  }
+]

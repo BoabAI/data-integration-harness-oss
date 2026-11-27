@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "id": "301",
+      "properties": {
+        "name": "Quandong Solar Pty Ltd", "domain": "quandongsolar.example.com",
+        "industry": "Renewable Energy", "hs_object_id": "301",
+        "createdate": "2026-01-10T08:00:00.000Z",
+        "lastmodifieddate": "2026-03-15T10:00:00.000Z"
+      },
+      "createdAt": "2026-01-10T08:00:00.000Z", "updatedAt": "2026-03-15T10:00:00.000Z"
+    },
+    {
+      "id": "302",
+      "properties": {
+        "name": "Wattlebird Engineering", "domain": "wattlebirdengineering.example.com",
+        "industry": "Manufacturing", "hs_object_id": "302",
+        "createdate": "2026-01-20T09:00:00.000Z",
+        "lastmodifieddate": "2026-03-20T14:00:00.000Z"
+      },
+      "createdAt": "2026-01-20T09:00:00.000Z", "updatedAt": "2026-03-20T14:00:00.000Z"
+    }
+  ]
+}

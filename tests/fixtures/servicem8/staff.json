@@ -1,0 +1,35 @@
+[
+  {
+    "uuid": "s-alice",
+    "first": "Alice",
+    "last": "Turner",
+    "email": "alice@example.test",
+    "mobile": "0311111111",
+    "phone": null,
+    "security_role": "Technician",
+    "active": 1,
+    "edit_date": "2026-04-17 08:00:00"
+  },
+  {
+    "uuid": "s-bob",
+    "first": "Bob",
+    "last": "Nguyen",
+    "email": "bob@example.test",
+    "mobile": null,
+    "phone": "0399999999",
+    "security_role": "Manager",
+    "active": 1,
+    "edit_date": "2026-04-17 08:05:00"
+  },
+  {
+    "uuid": "s-ghost",
+    "first": "Former",
+    "last": "Employee",
+    "email": null,
+    "mobile": null,
+    "phone": null,
+    "security_role": "Technician",
+    "active": 0,
+    "edit_date": "2025-12-01 09:00:00"
+  }
+]

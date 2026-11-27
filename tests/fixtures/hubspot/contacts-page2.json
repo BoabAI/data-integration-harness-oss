@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": "104",
+      "properties": {
+        "firstname": "Rick", "lastname": "Torres",
+        "email": "rick@portfreight.example.com", "phone": "0887654321",
+        "company": "Port Freight Co", "hs_object_id": "104",
+        "createdate": "2026-03-10T12:00:00.000Z",
+        "lastmodifieddate": "2026-03-28T09:00:00.000Z"
+      },
+      "createdAt": "2026-03-10T12:00:00.000Z", "updatedAt": "2026-03-28T09:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "uuid": "j-0001",
+    "generated_job_id": "1001",
+    "company_uuid": "c1-abcd-0001",
+    "status": "Quote",
+    "job_address": "12 Pier Rd, Melbourne VIC 3000",
+    "date": "2026-04-10",
+    "queue_uuid": "q-intake",
+    "category_uuid": "cat-plumb",
+    "total_invoice_amount": 450.00,
+    "work_done_description": "Quoted: replace brass gate valve",
+    "payment_method": null,
+    "edit_date": "2026-04-17 08:00:00"
+  },
+  {
+    "uuid": "j-0002",
+    "generated_job_id": "1002",
+    "company_uuid": "c1-abcd-0001",
+    "status": "Work Order",
+    "job_address": "12 Pier Rd, Melbourne VIC 3000",
+    "date": "2026-04-12",
+    "queue_uuid": "q-dispatch",
+    "category_uuid": "cat-plumb",
+    "total_invoice_amount": 1250.50,
+    "work_done_description": "In progress: replace gate valve and pressure test",
+    "payment_method": null,
+    "edit_date": "2026-04-17 08:05:00"
+  },
+  {
+    "uuid": "j-0003",
+    "generated_job_id": "1003",
+    "company_uuid": "c1-abcd-0002",
+    "status": "Completed",
+    "job_address": "44 Main St, Sydney NSW 2000",
+    "date": "2026-03-20",
+    "queue_uuid": "q-dispatch",
+    "category_uuid": "cat-elec",
+    "total_invoice_amount": 880.00,
+    "work_done_description": "Switchboard rewire complete, signed off.",
+    "payment_method": "EFT",
+    "edit_date": "2026-03-20 16:30:00"
+  },
+  {
+    "uuid": "j-0004",
+    "generated_job_id": "1004",
+    "company_uuid": "c1-abcd-0002",
+    "status": "Unsuccessful",
+    "job_address": null,
+    "date": "2026-02-01",
+    "queue_uuid": "q-intake",
+    "category_uuid": "cat-elec",
+    "total_invoice_amount": null,
+    "work_done_description": "Customer went elsewhere.",
+    "payment_method": null,
+    "edit_date": "2026-02-02 09:00:00"
+  },
+  {
+    "uuid": "j-0005",
+    "generated_job_id": "1005",
+    "company_uuid": "c1-abcd-0001",
+    "status": "On Hold",
+    "job_address": "12 Pier Rd, Melbourne VIC 3000",
+    "date": "2026-04-01",
+    "queue_uuid": "q-dispatch",
+    "category_uuid": "cat-plumb",
+    "total_invoice_amount": 200.00,
+    "work_done_description": "Awaiting part.",
+    "payment_method": null,
+    "edit_date": "2026-04-03 11:15:00"
+  }
+]

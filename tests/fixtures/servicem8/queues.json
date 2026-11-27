@@ -1,0 +1,5 @@
+[
+  { "uuid": "q-intake",   "name": "Intake",    "active": 1, "edit_date": "2026-04-01 09:00:00" },
+  { "uuid": "q-dispatch", "name": "Dispatch",  "active": 1, "edit_date": "2026-04-01 09:00:00" },
+  { "uuid": "q-archive",  "name": "Archived",  "active": 0, "edit_date": "2025-06-01 09:00:00" }
+]

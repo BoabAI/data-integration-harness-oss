@@ -1,0 +1,16 @@
+{
+  "Contacts": [
+    {
+      "ContactID": "c-003",
+      "Name": "Pacific Yachts",
+      "EmailAddress": "hello@pacificyachts.example",
+      "Phones": [
+        { "PhoneType": "DEFAULT", "PhoneNumber": "0398765432" }
+      ],
+      "ContactStatus": "ACTIVE",
+      "FirstName": "David",
+      "LastName": "Lee",
+      "AccountNumber": "PY003"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "c1-abcd-0004",
+    "active": 1,
+    "name": "Sunset Electrical",
+    "abn_number": "99887766554",
+    "email": "info@sunsetelec.example",
+    "mobile": "0322000111",
+    "phone": null,
+    "address": "44 Beach Ave",
+    "city": "Sydney",
+    "state": "NSW",
+    "post_code": "2000",
+    "country": "Australia",
+    "edit_date": "2026-04-17 08:10:00"
+  }
+]

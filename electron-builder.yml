@@ -1,0 +1,22 @@
+appId: com.example.business-insights
+productName: Business Insights
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - "!**/.vscode/*"
+  - "!src/*"
+  - "!tests/*"
+  - "!electron.vite.config.*"
+mac:
+  target:
+    - dmg
+    - zip
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+win:
+  target:
+    - nsis
+nsis:
+  oneClick: true
+  perMachine: false
+npmRebuild: true

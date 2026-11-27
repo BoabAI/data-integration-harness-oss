@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "id": "201",
+      "properties": {
+        "dealname": "Quandong Solar \u2014 Predictive Maintenance",
+        "dealstage": "closedwon", "amount": "28000",
+        "closedate": "2026-02-28T00:00:00.000Z", "pipeline": "default",
+        "hs_object_id": "201",
+        "createdate": "2026-01-20T10:00:00.000Z",
+        "lastmodifieddate": "2026-02-28T16:00:00.000Z"
+      },
+      "createdAt": "2026-01-20T10:00:00.000Z", "updatedAt": "2026-02-28T16:00:00.000Z"
+    },
+    {
+      "id": "202",
+      "properties": {
+        "dealname": "Wattlebird Engineering \u2014 Route Optimisation",
+        "dealstage": "contractsent", "amount": "45000",
+        "closedate": "2026-05-01T00:00:00.000Z", "pipeline": "default",
+        "hs_object_id": "202",
+        "createdate": "2026-02-15T09:00:00.000Z",
+        "lastmodifieddate": "2026-03-30T11:00:00.000Z"
+      },
+      "createdAt": "2026-02-15T09:00:00.000Z", "updatedAt": "2026-03-30T11:00:00.000Z"
+    },
+    {
+      "id": "203",
+      "properties": {
+        "dealname": "Port Freight \u2014 Warehouse AI",
+        "dealstage": "qualifiedtobuy", "amount": null, "closedate": null,
+        "pipeline": "default", "hs_object_id": "203",
+        "createdate": "2026-03-10T12:00:00.000Z",
+        "lastmodifieddate": "2026-03-10T12:00:00.000Z"
+      },
+      "createdAt": "2026-03-10T12:00:00.000Z", "updatedAt": "2026-03-10T12:00:00.000Z"
+    }
+  ]
+}

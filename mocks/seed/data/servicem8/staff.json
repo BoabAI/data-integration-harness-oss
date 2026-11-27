@@ -1,0 +1,57 @@
+[
+  {
+    "uuid": "s-alice",
+    "first": "Alice",
+    "last": "Turner",
+    "email": "alice@example.test",
+    "mobile": "0320000000",
+    "phone": null,
+    "security_role": "Technician",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "s-bob",
+    "first": "Bob",
+    "last": "Nguyen",
+    "email": "bob@example.test",
+    "mobile": "0320100001",
+    "phone": null,
+    "security_role": "Manager",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "s-carol",
+    "first": "Carol",
+    "last": "Smith",
+    "email": "carol@example.test",
+    "mobile": "0320200002",
+    "phone": null,
+    "security_role": "Technician",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "s-dan",
+    "first": "Dan",
+    "last": "Wright",
+    "email": "dan@example.test",
+    "mobile": "0320300003",
+    "phone": null,
+    "security_role": "Technician",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  },
+  {
+    "uuid": "s-eve",
+    "first": "Eve",
+    "last": "Patel",
+    "email": "eve@example.test",
+    "mobile": "0320400004",
+    "phone": null,
+    "security_role": "Office",
+    "active": 1,
+    "edit_date": "2026-05-01 00:00:00"
+  }
+]

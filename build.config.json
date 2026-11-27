@@ -1,0 +1,4 @@
+{
+  "enabledApis": ["xero", "hubspot", "servicem8"],
+  "showMockMode": true
+}

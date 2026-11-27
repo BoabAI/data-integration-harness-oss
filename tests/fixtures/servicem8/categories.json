@@ -1,0 +1,5 @@
+[
+  { "uuid": "cat-plumb", "name": "Plumbing",   "colour": "#3498db", "active": 1, "edit_date": "2026-04-01 09:00:00" },
+  { "uuid": "cat-elec",  "name": "Electrical", "color":  "#e74c3c", "active": 1, "edit_date": "2026-04-01 09:00:00" },
+  { "uuid": "cat-none",  "name": null,          "colour": null,      "active": 1, "edit_date": "2026-04-01 09:00:00" }
+]

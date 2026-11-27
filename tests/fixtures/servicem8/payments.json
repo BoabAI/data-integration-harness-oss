@@ -1,0 +1,32 @@
+[
+  {
+    "uuid": "p-0001",
+    "invoice_uuid": "i-0002",
+    "job_uuid": "j-0003",
+    "amount": 880.00,
+    "payment_date": "2026-03-25",
+    "payment_method": "EFT",
+    "notes": "Paid in full",
+    "edit_date": "2026-03-25 10:55:00"
+  },
+  {
+    "uuid": "p-0002",
+    "invoice_uuid": null,
+    "job_uuid": "j-0002",
+    "amount": 500.00,
+    "payment_date": "2026-04-15",
+    "payment_method": "Card",
+    "notes": "Deposit",
+    "edit_date": "2026-04-15 14:00:00"
+  },
+  {
+    "uuid": "p-0003",
+    "invoice_uuid": "i-0001",
+    "job_uuid": "j-0002",
+    "amount": null,
+    "payment_date": null,
+    "payment_method": null,
+    "notes": null,
+    "edit_date": "2026-04-16 09:00:00"
+  }
+]
